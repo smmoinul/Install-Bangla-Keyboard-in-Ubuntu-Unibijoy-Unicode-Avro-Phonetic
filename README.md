@@ -15,7 +15,9 @@ Step 2: Run the following command
 bash: 
   sudo apt install ibus-m17n m17n-db ibus-gtk m17n-contrib
 
-📝 If you get an error for “m17n-contrib”, remove it from the command and retry.
+📝 Note:
+If you get an error like E: Package ‘m17n-contrib’ has no installation candidate,
+then remove m17n-contrib from the command and retry.
 
 Step 3: Check if Unijoy is installed
 
@@ -74,3 +76,8 @@ bash:
 Restart system if Avro doesn’t appear
 
 Use Unicode fonts for clear Bangla display
+
+
+💻 Repository Info
+Repository: Install Bangla Keyboard in Ubuntu (Unijoy & Avro)
+Author: @smmoinul
